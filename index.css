@@ -369,6 +369,7 @@ p  { color: var(--clr-muted); line-height: 1.75; }
 }
 
 .hero-badge {
+  text-wrap: balance;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
