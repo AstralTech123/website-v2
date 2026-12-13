@@ -283,6 +283,10 @@
     text-align: center;
 }
 
+@media (min-width: 901px) {
+    .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 /* ── Responsive ── */
 @media (max-width: 900px) {
     .landing-section-grid {

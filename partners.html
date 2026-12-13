@@ -14,7 +14,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Partner Program | Astral Tech Advisors</title>
   <meta name="description"
-    content="Refer a business to Astral Tech Advisors and earn 20% of their first year. You make the introduction; we handle the rest — no selling, no quota, no cost." />
+    content="Refer a business to Astral Tech Advisors and earn 20% of their first year. See how referrals work and apply to become a partner." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="stylesheet" href="index.css" />
 
@@ -236,6 +236,8 @@
     .pp-btn-ghost:hover { border-color: rgba(6,182,212,0.6) !important; background: rgba(6,182,212,0.08) !important; box-shadow: 0 0 24px rgba(6,182,212,0.25); color: #FFFFFF !important; }
     .pp-card-v:hover { transform: translateY(-4px); border-color: rgba(124,58,237,0.5) !important; box-shadow: 0 0 32px rgba(124,58,237,0.2); }
     .pp-card-c:hover { transform: translateY(-4px); border-color: rgba(6,182,212,0.5) !important; box-shadow: 0 0 32px rgba(6,182,212,0.18); }
+    #partner-form > div { min-width: 0; justify-content: flex-end; }
+    .pp-field option { color: white; background: #0D1129; }
     .pp-field:focus { border-color: #7C3AED !important; box-shadow: 0 0 0 3px rgba(124,58,237,0.25) !important; }
   </style>
 </head>
@@ -259,7 +261,7 @@
         </ul>
         <a href="https://calendly.com/contact-astraltechadvisors/30min" target="_blank" rel="noopener"
           class="btn btn-primary btn-sm nav-cta">Book Now <span aria-hidden="true">→</span></a>
-        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-links">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -280,7 +282,7 @@
         <a href="#apply" style="position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(135deg, #7C3AED, #06B6D4); color: #FFFFFF; font-weight: 600; font-size: 1rem; padding: 0.85rem 2rem; border-radius: 999px; box-shadow: 0 4px 20px rgba(124,58,237,0.45); transition: transform 200ms cubic-bezier(0.16,1,0.3,1), box-shadow 200ms cubic-bezier(0.16,1,0.3,1);" class="pp-btn-primary">Apply to become a partner<span aria-hidden="true">→</span></a>
         <a href="mailto:contact@astraltechadvisors.com?subject=Partner%20program%20question" style="display: inline-flex; align-items: center; gap: 10px; border: 1.5px solid rgba(255,255,255,0.14); background: rgba(255,255,255,0.04); backdrop-filter: blur(10px); color: #FFFFFF; font-weight: 600; font-size: 1rem; padding: 0.85rem 2rem; border-radius: 999px; transition: border-color 200ms, background 200ms, box-shadow 200ms;" class="pp-btn-ghost">Have a question first? Talk to us.</a>
       </div>
-      <p style="margin: 0; font-size: 0.82rem; font-weight: 500; color: #64748B; letter-spacing: 0.02em;">Certified QuickBooks ProAdvisor · Intuit Silver Partner · Atlanta, GA</p>
+      <p style="margin: 0; font-size: 0.82rem; font-weight: 500; color: #CBD5E1; text-wrap: balance; letter-spacing: 0.02em;">Certified QuickBooks ProAdvisor · Intuit Silver Partner · Atlanta, GA</p>
     </div>
   </section>
 
@@ -321,7 +323,7 @@
     <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; margin-bottom: clamp(28px, 5vw, 44px);">
       <span style="display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(6,182,212,0.35); background: rgba(6,182,212,0.07); color: #06B6D4; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.5rem 1.15rem; border-radius: 999px;">How it works</span>
       <h2 style="margin: 0; font-weight: 800; font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.15; letter-spacing: -0.02em; color: #FFFFFF; text-wrap: balance;">You introduce. <span style="color: #7C3AED;">We do the rest.</span></h2>
-      <p style="margin: 0; max-width: 600px; font-size: clamp(1rem, 2.1vw, 1.1rem); line-height: 1.7; color: #94A3B8;">This is not a sales job. There is nothing to sell, no quota, and no cost to you.</p>
+      <p style="margin: 0; max-width: 600px; font-size: clamp(1rem, 2.1vw, 1.1rem); line-height: 1.7; color: #94A3B8;">Sign the referral agreement and get your client’s permission before making an introduction.</p>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px;">
       <div style="background: linear-gradient(135deg, rgba(124,58,237,0.08), rgba(6,182,212,0.04)); border: 1px solid rgba(255,255,255,0.10); border-radius: 16px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; transition: transform 350ms cubic-bezier(0.16,1,0.3,1), border-color 350ms, box-shadow 350ms;" class="pp-card-v">
@@ -337,7 +339,7 @@
       <div style="background: linear-gradient(135deg, rgba(124,58,237,0.08), rgba(6,182,212,0.04)); border: 1px solid rgba(255,255,255,0.10); border-radius: 16px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; transition: transform 350ms cubic-bezier(0.16,1,0.3,1), border-color 350ms, box-shadow 350ms;" class="pp-card-v">
         <span style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: rgba(124,58,237,0.15); border: 1px solid rgba(124,58,237,0.35); color: #C4B5FD; font-size: 1.1rem; font-weight: 800;">3</span>
         <h3 style="margin: 0; font-size: 1.05rem; font-weight: 600; color: #FFFFFF;">They come on board.</h3>
-        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65; color: #94A3B8;">We tell you the moment it happens, and we keep you posted either way.</p>
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.65; color: #94A3B8;">If the business decides to move forward, we agree on scope and timing directly with them.</p>
       </div>
       <div style="background: linear-gradient(135deg, rgba(124,58,237,0.08), rgba(6,182,212,0.04)); border: 1px solid rgba(255,255,255,0.10); border-radius: 16px; padding: 26px 24px; display: flex; flex-direction: column; gap: 14px; transition: transform 350ms cubic-bezier(0.16,1,0.3,1), border-color 350ms, box-shadow 350ms;" class="pp-card-c">
         <span style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: rgba(6,182,212,0.12); border: 1px solid rgba(6,182,212,0.35); color: #22D3EE; font-size: 1.1rem; font-weight: 800;">4</span>
@@ -355,10 +357,10 @@
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
         <span style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,0.10); background: rgba(255,255,255,0.04); color: #E2E8F0; font-size: 0.85rem; font-weight: 500; padding: 0.5rem 1rem; border-radius: 999px;"><span aria-hidden="true" style="color: #22D3EE; font-size: 10px;">✦</span>Certified QuickBooks ProAdvisor</span>
         <span style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,0.10); background: rgba(255,255,255,0.04); color: #E2E8F0; font-size: 0.85rem; font-weight: 500; padding: 0.5rem 1rem; border-radius: 999px;"><span aria-hidden="true" style="color: #9F60F5; font-size: 10px;">✦</span>Intuit Silver Partner</span>
-        <span style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,0.10); background: rgba(255,255,255,0.04); color: #E2E8F0; font-size: 0.85rem; font-weight: 500; padding: 0.5rem 1rem; border-radius: 999px;"><span aria-hidden="true" style="color: #22D3EE; font-size: 10px;">✦</span>Fifteen years in accounting, seven as a controller</span>
+        <span style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,0.10); background: rgba(255,255,255,0.04); color: #E2E8F0; font-size: 0.85rem; font-weight: 500; padding: 0.5rem 1rem; border-radius: 999px;"><span aria-hidden="true" style="color: #22D3EE; font-size: 10px;">✦</span>25 years of combined accounting experience, including seven as a controller</span>
         <span style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(255,255,255,0.10); background: rgba(255,255,255,0.04); color: #E2E8F0; font-size: 0.85rem; font-weight: 500; padding: 0.5rem 1rem; border-radius: 999px;"><span aria-hidden="true" style="color: #9F60F5; font-size: 10px;">✦</span>Atlanta based, working with clients nationwide</span>
       </div>
-      <p style="margin: 0; max-width: 640px; font-size: clamp(1.02rem, 2.2vw, 1.15rem); line-height: 1.75; color: #E2E8F0; border: 1px solid rgba(124,58,237,0.3); background: linear-gradient(135deg, rgba(124,58,237,0.10), rgba(6,182,212,0.05)); border-radius: 16px; padding: clamp(20px, 4vw, 28px) clamp(22px, 4.5vw, 32px);"><strong style="color: #9F60F5; font-weight: 600;">We do not do tax.</strong> We are not trying to take over anyone’s client relationship. We clean up the books and hand back something you and your client can actually work with.</p>
+      <p style="margin: 0; max-width: 640px; font-size: clamp(1.02rem, 2.2vw, 1.15rem); line-height: 1.75; color: #E2E8F0; border: 1px solid rgba(124,58,237,0.3); background: linear-gradient(135deg, rgba(124,58,237,0.10), rgba(6,182,212,0.05)); border-radius: 16px; padding: clamp(20px, 4vw, 28px) clamp(22px, 4.5vw, 32px);"><strong style="color: #9F60F5; font-weight: 600;">We handle the books.</strong> Your client’s tax professional handles preparation and advice. We organize the reports they need.</p>
     </div>
   </section>
 
@@ -369,7 +371,7 @@
       <p style="margin: 0; max-width: 620px; font-size: clamp(1rem, 2.1vw, 1.1rem); line-height: 1.7; color: #94A3B8;">The tell is an owner who is doing their own books at night.</p>
     </div>
     <div style="display: flex; flex-wrap: wrap; gap: 18px; align-items: stretch;">
-      <div style="flex: 1.5; min-width: 280px; background: linear-gradient(135deg, rgba(124,58,237,0.10), rgba(6,182,212,0.05)); border: 1px solid rgba(255,255,255,0.10); border-radius: 24px; backdrop-filter: blur(20px); padding: clamp(24px, 4.5vw, 36px); display: flex; flex-direction: column; gap: 16px;">
+      <div style="flex: 1.5; min-width: min(280px, 100%); background: linear-gradient(135deg, rgba(124,58,237,0.10), rgba(6,182,212,0.05)); border: 1px solid rgba(255,255,255,0.10); border-radius: 24px; backdrop-filter: blur(20px); padding: clamp(24px, 4.5vw, 36px); display: flex; flex-direction: column; gap: 16px;">
         <h3 style="margin: 0 0 4px; font-size: 1.05rem; font-weight: 600; color: #FFFFFF;">A good fit looks like</h3>
         <div style="display: flex; gap: 12px; align-items: flex-start;"><span aria-hidden="true" style="color: #22D3EE; font-weight: 700; flex: none; line-height: 1.6;">✓</span><span style="font-size: 0.95rem; line-height: 1.6; color: #E2E8F0;">Small businesses, roughly 1 to 50 people</span></div>
         <div style="display: flex; gap: 12px; align-items: flex-start;"><span aria-hidden="true" style="color: #22D3EE; font-weight: 700; flex: none; line-height: 1.6;">✓</span><span style="font-size: 0.95rem; line-height: 1.6; color: #E2E8F0;">Service businesses, professional firms, agencies, contractors, real estate, hospitality</span></div>
@@ -397,10 +399,10 @@
       <span style="display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(6,182,212,0.35); background: rgba(6,182,212,0.07); color: #06B6D4; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.5rem 1.15rem; border-radius: 999px;">Common questions</span>
       <h2 style="margin: 0; font-weight: 800; font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.15; letter-spacing: -0.02em; color: #FFFFFF;">Asked before you have to ask</h2>
     </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 36px 48px;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 36px 48px;">
       <div style="display: flex; flex-direction: column; gap: 8px;">
-        <h3 style="margin: 0; font-size: 1.02rem; font-weight: 600; color: #FFFFFF;">Does it cost me anything?</h3>
-        <p style="margin: 0; font-size: 0.95rem; line-height: 1.7; color: #94A3B8;">No. There is no fee, no minimum, and no exclusivity. Refer one business or ten or none.</p>
+        <h3 style="margin: 0; font-size: 1.02rem; font-weight: 600; color: #FFFFFF;">Where can I review the terms?</h3>
+        <p style="margin: 0; font-size: 0.95rem; line-height: 1.7; color: #94A3B8;">Ask us about participation requirements before you apply. We’ll go over the terms with you before you sign.</p>
       </div>
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <h3 style="margin: 0; font-size: 1.02rem; font-weight: 600; color: #FFFFFF;">Do I have to sell anything?</h3>
@@ -416,11 +418,11 @@
       </div>
       <div style="display: flex; flex-direction: column; gap: 8px;">
         <h3 style="margin: 0; font-size: 1.02rem; font-weight: 600; color: #FFFFFF;">I am a CPA, attorney, or licensed professional. Can I participate?</h3>
-        <p style="margin: 0; font-size: 0.95rem; line-height: 1.7; color: #94A3B8;">Often yes, but your own professional conduct rules may require you to disclose referral compensation to your clients, or may restrict accepting it. Please check. And if your rules make the commission awkward, tell us and we will simply refer work to each other instead. Honestly, a two-way referral relationship is usually worth more than a one-time check.</p>
+        <p style="margin: 0; font-size: 0.95rem; line-height: 1.7; color: #94A3B8;">Check your professional rules before referring clients or accepting compensation. If you prefer an unpaid arrangement, ask us about it.</p>
       </div>
       <div style="display: flex; flex-direction: column; gap: 8px;">
-        <h3 style="margin: 0; font-size: 1.02rem; font-weight: 600; color: #FFFFFF;">How do I know you will tell me if my referral signs?</h3>
-        <p style="margin: 0; font-size: 0.95rem; line-height: 1.7; color: #94A3B8;">We will, in writing, either way. You will also hear from us when the 90 days is up.</p>
+        <h3 style="margin: 0; font-size: 1.02rem; font-weight: 600; color: #FFFFFF;">What information should I share?</h3>
+        <p>Start with your own firm’s details. After approval, ask the business owner for permission to introduce us by email.</p>
       </div>
     </div>
   </section>
@@ -430,10 +432,11 @@
     <div style="position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; margin-bottom: clamp(28px, 5vw, 40px);">
       <span style="display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(6,182,212,0.35); background: rgba(6,182,212,0.07); color: #06B6D4; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; padding: 0.5rem 1.15rem; border-radius: 999px;">Apply</span>
       <h2 style="margin: 0; font-weight: 800; font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.15; letter-spacing: -0.02em; color: #FFFFFF; text-wrap: balance;">Interested? Tell us a little about yourself.</h2>
+      <p style="margin: 0; max-width: 560px; font-size: 1rem; line-height: 1.65; color: #94A3B8;">We partner with established firms that already work with small businesses. Please leave client details off this application.</p>
     </div>
     <!-- SUBMISSION ENDPOINT -->
     <form id="partner-form" action="https://formspree.io/f/xdapndyn" method="POST"
-          style="position: relative; z-index: 1; background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(6,182,212,0.06)); border: 1px solid rgba(255,255,255,0.10); border-radius: 24px; backdrop-filter: blur(20px); padding: clamp(22px, 4.5vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px;">
+          style="position: relative; z-index: 1; background: linear-gradient(135deg, rgba(124,58,237,0.12), rgba(6,182,212,0.06)); border: 1px solid rgba(255,255,255,0.10); border-radius: 24px; backdrop-filter: blur(20px); padding: clamp(22px, 4.5vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 18px;">
       <!-- Formspree config + spam honeypot -->
       <input type="hidden" name="_subject" value="New Partner Application (Astral Tech Advisors)" />
       <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true"
@@ -451,8 +454,35 @@
         <input id="pf-phone" name="phone" type="tel" autocomplete="tel" style="width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; padding: 0.75rem 1rem; font-family: inherit; font-size: 1rem; color: #FFFFFF; outline: none; transition: border-color 200ms, box-shadow 200ms;" class="pp-field">
       </div>
       <div style="display: flex; flex-direction: column; gap: 7px;">
-        <label for="pf-business" style="font-size: 0.85rem; font-weight: 600; color: #E2E8F0;">Business or firm name <span style="color: #64748B; font-weight: 400;">(optional)</span></label>
-        <input id="pf-business" name="business" type="text" autocomplete="organization" style="width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; padding: 0.75rem 1rem; font-family: inherit; font-size: 1rem; color: #FFFFFF; outline: none; transition: border-color 200ms, box-shadow 200ms;" class="pp-field">
+        <label for="pf-business" style="font-size: 0.85rem; font-weight: 600; color: #E2E8F0;">Business or firm name <span style="color: #22D3EE;">*</span></label>
+        <input id="pf-business" name="business" type="text" required="required" autocomplete="organization" style="width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; padding: 0.75rem 1rem; font-family: inherit; font-size: 1rem; color: #FFFFFF; outline: none; transition: border-color 200ms, box-shadow 200ms;" class="pp-field">
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 7px;">
+        <label for="pf-website" style="font-size: 0.85rem; font-weight: 600; color: #E2E8F0;">Website <span style="color: #22D3EE;">*</span></label>
+        <input id="pf-website" name="website" type="text" required="required" placeholder="yourfirm.com" inputmode="url" autocomplete="url" style="width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; padding: 0.75rem 1rem; font-family: inherit; font-size: 1rem; color: #FFFFFF; outline: none; transition: border-color 200ms, box-shadow 200ms;" class="pp-field">
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 7px;">
+        <label for="pf-location" style="font-size: 0.85rem; font-weight: 600; color: #E2E8F0;">Where are most of your clients? <span style="color: #22D3EE;">*</span></label>
+        <input id="pf-location" name="client_location" type="text" required="required" placeholder="City and state" style="width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; padding: 0.75rem 1rem; font-family: inherit; font-size: 1rem; color: #FFFFFF; outline: none; transition: border-color 200ms, box-shadow 200ms;" class="pp-field">
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 7px;">
+        <label for="pf-years" style="font-size: 0.85rem; font-weight: 600; color: #E2E8F0;">Years in business <span style="color: #22D3EE;">*</span></label>
+        <select id="pf-years" name="years_in_business" required="required" style="width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; padding: 0.75rem 1rem; font-family: inherit; font-size: 1rem; color: #FFFFFF; outline: none; transition: border-color 200ms, box-shadow 200ms;" class="pp-field">
+          <option value="" disabled selected>Choose one</option>
+          <option value="Under 1 year">Under 1 year</option>
+          <option value="1 to 3 years">1 to 3 years</option>
+          <option value="More than 3 years">More than 3 years</option>
+        </select>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 7px;">
+        <label for="pf-clients" style="font-size: 0.85rem; font-weight: 600; color: #E2E8F0;">Small-business clients you work with today <span style="color: #22D3EE;">*</span></label>
+        <select id="pf-clients" name="small_business_clients" required="required" style="width: 100%; box-sizing: border-box; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.10); border-radius: 12px; padding: 0.75rem 1rem; font-family: inherit; font-size: 1rem; color: #FFFFFF; outline: none; transition: border-color 200ms, box-shadow 200ms;" class="pp-field">
+          <option value="" disabled selected>Choose one</option>
+          <option value="None yet">None yet</option>
+          <option value="1 to 10">1 to 10</option>
+          <option value="11 to 50">11 to 50</option>
+          <option value="More than 50">More than 50</option>
+        </select>
       </div>
       <div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 7px;">
         <label for="pf-licensed" style="font-size: 0.85rem; font-weight: 600; color: #E2E8F0;">Are you a licensed professional?</label>
@@ -471,7 +501,7 @@
       <button type="submit" id="pf-submit" style="grid-column: 1 / -1; position: relative; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: linear-gradient(135deg, #7C3AED, #06B6D4); color: #FFFFFF; font-family: inherit; font-weight: 600; font-size: 1rem; padding: 0.9rem 2rem; border: none; border-radius: 999px; cursor: pointer; box-shadow: 0 4px 20px rgba(124,58,237,0.45); transition: transform 200ms cubic-bezier(0.16,1,0.3,1), box-shadow 200ms cubic-bezier(0.16,1,0.3,1);" class="pp-btn-primary">Submit application<span aria-hidden="true">→</span></button>
       <p id="pf-note" hidden style="grid-column: 1 / -1; margin: 0; text-align: center; font-size: 0.92rem; line-height: 1.6; color: #22D3EE;"></p>
     </form>
-    <p style="position: relative; z-index: 1; margin: 18px auto 0; max-width: 560px; text-align: center; font-size: 0.88rem; line-height: 1.65; color: #94A3B8;">We review every application personally and get back to you within two business days. If it is a fit, we will send you the partner agreement and everything you need.</p>
+    <p style="position: relative; z-index: 1; margin: 18px auto 0; max-width: 560px; text-align: center; font-size: 0.88rem; line-height: 1.65; color: #94A3B8;">We review each application and contact you about next steps. Applying does not enroll you in the program.</p>
   </section>
 
   <div aria-hidden="true" style="position: relative; z-index: 1; display: flex; align-items: center; gap: 16px; max-width: 1000px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 48px);">
@@ -511,7 +541,7 @@
       const btn = document.getElementById('pf-submit');
       const note = document.getElementById('pf-note');
       const MESSAGES = {
-        sent: 'Application received. We review every application personally and will reply within two business days.',
+        sent: 'Application received. We’ll review your information and contact you about next steps.',
         error: 'Something went wrong sending your application. Please email contact@astraltechadvisors.com instead.'
       };
 

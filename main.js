@@ -16,7 +16,7 @@ const $$ = (s, ctx = document) => [...ctx.querySelectorAll(s)];
    ============================================================ */
 (function initBgStars() {
   const canvas = $('#bg-canvas');
-  if (!canvas) return;
+  if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const ctx = canvas.getContext('2d');
   let W, H, stars = [];
@@ -224,7 +224,7 @@ const $$ = (s, ctx = document) => [...ctx.querySelectorAll(s)];
 (function initHeroParallax() {
   const hero = $('.hero');
   const orbs = $$('.hero .orb');
-  if (!hero || !orbs.length) return;
+  if (!hero || !orbs.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const FACTOR = 18;
 
@@ -259,7 +259,7 @@ const $$ = (s, ctx = document) => [...ctx.querySelectorAll(s)];
 
     const data = new FormData(form);
 
-    fetch('https://formspree.io/f/xdapndyn', {
+    fetch(form.action, {
       method: 'POST',
       body: data,
       headers: { 'Accept': 'application/json' }
@@ -307,7 +307,7 @@ const $$ = (s, ctx = document) => [...ctx.querySelectorAll(s)];
     const data = new FormData(form);
     data.append('_subject', 'New Newsletter Signup - Astral Tech Advisors');
 
-    fetch('https://formspree.io/f/xdapndyn', {
+    fetch(form.action, {
       method: 'POST',
       body: data,
       headers: { 'Accept': 'application/json' }
